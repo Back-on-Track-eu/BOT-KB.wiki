@@ -21,7 +21,7 @@ Extensions to the format include specifying which trains are night trains:
 https://developers.google.com/transit/gtfs/reference/extended-route-types
 
 ### NeTeX
-An alternative format which is used in some cases is NeTeX. Detals can be found here: https://netex-cen.eu/
+An alternative format which is used in some cases is NeTeX. Details can be found here: https://netex-cen.eu/
 
 A model for accessing all transport information has been set up by the EU and consists of each member state being responsible for their own National Access Point.
 
@@ -37,18 +37,18 @@ You download the timetables for train and other services (in GTFX format) here:
 a key question is how to pick out the night time services
 
 ### Belgium
-Details about the GTFX service is available here: https://www.transportdata.be/en/dataset/sncb-gfts-scheduled-timetable-and-real-time-data
+
+NAP: https://www.transportdata.be/en/dataset/sncb-gfts-scheduled-timetable-and-real-time-data
 
 TO access the service, you will need to complete a standard license agreement form and email it to sncb.be. Details are here: https://www.belgiantrain.be/en/support/forms/public-data
 
 ### Bulgaria
-The NAP currently does not contain railway data, but details of future work should be here: 
-https://www.mtc.government.bg/en/category/294/national-access-points-transport-related-data
+NAP: https://www.mtc.government.bg/en/category/294/national-access-points-transport-related-data
+
+The NAP currently does not contain railway data
 
 ### Croatia
-
-Details of the various datasets are here:
-https://www.promet-info.hr/en/datasets
+NAP: https://www.promet-info.hr/en/datasets
 
 The endpoints were protected by basic authentication - not sure how to get access
 
@@ -65,19 +65,19 @@ Site was down when last tried.
 ### Denmark
 NAP: https://du-portal-ui.dataudveksler.app.vd.dk/
 
-Timetable data here, but couldn't see how to actually download it: https://du-portal-ui.dataudveksler.app.vd.dk/data/62/overview
+Static Data: https://www.rejseplanen.info/labs/GTFS.zip
 
 ### Estonia
 NAP: https://web.peatus.ee/
 
-Nice map but can't see how to download data
+Static Data: https://peatus.ee/gtfs/gtfs.zip
 
 ### Finland
 NAP: http://www.finap.fi/
 
-Route information (presumably a test site): https://vrgroup-test.apigee.io/
+Static Data: https://traffic.navici.com/tiedostot/gtfs.zip
 
-need an account to get the dataset - I struggled with logging in
+Route information (presumably a test site): https://vrgroup-test.apigee.io/
 
 ### France
 NAP: https://transport.data.gouv.fr/
@@ -110,7 +110,7 @@ need to register and provide EU VAT number
 ### Ireland 
 NAP: https://data.gov.ie
 
-https://www.transportforireland.ie/transitData/Data/GTFS_Irish_Rail.zip
+Static data: https://www.transportforireland.ie/transitData/Data/GTFS_Irish_Rail.zip
 
 Real time: https://data.gov.ie/dataset/realtime-passenger-information-gtfsr/resource/cf4d42d8-9cde-45db-bac6-e2cfc9a9cc36?inner_span=True
 
@@ -123,19 +123,18 @@ Can't find dataset
 
 NAP: https://lvceli.lv/en/road-network/statistical-data/transport-sector-open-data/
 
-Rail static data: https://www.pv.lv/xml/atdtransit/
+Static data: https://www.pv.lv/xml/atdtransit/
 
 ### Lithuania 
-
 NAP: www.visimarsrutai.lt/gtfs
 
-download all static data: https://www.visimarsrutai.lt/gtfs/gtfs_all.zip
+Static data: https://www.visimarsrutai.lt/gtfs/gtfs_all.zip
 
 
 ### Luxembourg 
 NAP: https://data.public.lu/en/
 
-Static data download: https://data.public.lu/fr/datasets/horaires-et-arrets-des-transport-publics-gtfs/
+Static data: https://data.public.lu/fr/datasets/horaires-et-arrets-des-transport-publics-gtfs/
 
 ### Malta 
 NAP: https://geoservices.transport.gov.mt/egis
@@ -144,8 +143,7 @@ NAP: https://geoservices.transport.gov.mt/egis
 ### Netherlands
 https://ntm.ndw.nu 
 
-http://gtfs.openov.nl/gtfs-rt/gtfs-openov-nl.zip
-
+Static data: http://gtfs.openov.nl/gtfs-rt/gtfs-openov-nl.zip
 
 ### Norway 
 NAP: https://transportportal.atlas.vegvesen.no/no/
@@ -153,7 +151,6 @@ NAP: https://transportportal.atlas.vegvesen.no/no/
 Static data: https://storage.googleapis.com/marduk-production/outbound/gtfs/rb_norway-aggregated-gtfs.zip
 
 Real time data: https://developer.entur.org/pages-real-time-intro
-
 
 ### Poland
 NAP: https://dane.gov.pl/en/dataset
@@ -192,10 +189,12 @@ Details on how to get static data: https://www.trafiklab.se/api/trafiklab-apis/g
 
 
 ### Switzerland 
-www.opentransportdata.swiss
+NAP: www.opentransportdata.swiss
+
+Static data: https://gtfs.geops.ch/dl/gtfs_complete.zip
 
 ### United Kingdom 
-https://data.gov.uk/
+NAP: https://data.gov.uk/
 
 ## Operator APIs
 
