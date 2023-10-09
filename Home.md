@@ -1,6 +1,6 @@
-Welcome to the BOT wiki!
+Welcome to the (suggested) BOT wiki!
 
-[Back on Track](https://back-on-track.eu/) is an organisation committed to more, better and affordable nighttrains.
+[Back on Track](https://back-on-track.eu/) is an organisation committed to more, better and affordable night trains.
 This repository has been created to provide information and other resources to:
  1. promote existing night train services
  2. campaign for additional night trains
