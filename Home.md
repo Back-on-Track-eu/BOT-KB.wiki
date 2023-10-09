@@ -9,8 +9,8 @@ It's primarily designed for those who are members of the group and will consist 
 
 ### promoting existing night train services
 There are various things needed to help promote existing night trains services and they split into three categories
-1. gather - Detail how to get information from different sources for existing night trains and coded examples. The page for this is [here](gathering existing services).
-2. store - Information gathered (usually) needs to be stored somewhere and work is underway to bring this about. The page for this is [here](storing existing services).
+1. gather - Detail how to get information from different sources for existing night trains and coded examples. The page for this is [here](gathering-existing-services).
+2. store - Information gathered (usually) needs to be stored somewhere and work is underway to bring this about. The page for this is [here](storing-existing-services).
 3. present - The information gathered and stored can then be presented in maps and other useful resources. The page for this is [here](presenting existing services).
 
 ### campaigning for additional night trains
