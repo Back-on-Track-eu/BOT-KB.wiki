@@ -14,7 +14,7 @@ There are also resources on how to work with GTFS here: https://github.com/CUTR-
 
 Core information such as operators, routes and stops is available as a zipped set of comma delimited .txt files to be downloaded periodically. This is referred to as static data.
 
-Realtime updates, or dynamic data is available via a call to an API.
+Realtime updates, or dynamic data is available via a call to an API. https://developers.google.com/transit/gtfs-realtime
 
 ### NeTeX
 An alternative format which is used in some cases is NeTeX. Detals can be found here: https://netex-cen.eu/
@@ -31,7 +31,121 @@ You download the timetables for train and other services (in GTFX format) here:
 [https://www.mobilitydata.gv.at/en/daten/soll-fahrplandaten-gtfs](https://data.oebb.at/de/datensaetze~soll-fahrplan-gtfs~)
 a key question is how to pick out the night time services
 
-...other countries to be completed
+### Belgium
+Details about the GTFX service is available here: https://www.transportdata.be/en/dataset/sncb-gfts-scheduled-timetable-and-real-time-data
+TO access the service, you will need to complete a standard license agreement form and email it to sncb.be. Details are here: https://www.belgiantrain.be/en/support/forms/public-data
+
+### Bulgaria
+The NAP currently does not contain railway data, but details of future work should be here: 
+https://www.mtc.government.bg/en/category/294/national-access-points-transport-related-data
+
+### Croatia
+
+Details of the various datasets are here:
+https://www.promet-info.hr/en/datasets
+
+The endpoints were protected by basic authentication - not sure how to get access
+
+### Cyprus
+NAP: http://www.traffic4cyprus.org.cy/dataset
+
+No trains...
+
+### Czech Republic
+NAP: http://registr.dopravniinfo.cz/en/
+
+Site was down when last tried.
+
+### Denmark
+NAP: https://du-portal-ui.dataudveksler.app.vd.dk/
+
+Timetable data here, but couldn't see how to actually download it: https://du-portal-ui.dataudveksler.app.vd.dk/data/62/overview
+
+### Estonia
+NAP: https://web.peatus.ee/
+
+Nice map but can't see how to download data
+
+### Finland
+NAP: http://www.finap.fi/
+
+Route information (presumably a test site): https://vrgroup-test.apigee.io/
+need an account to get the dataset - I struggled with logging in
+
+### France
+NAP: https://transport.data.gouv.fr/
+
+Intercites: https://eu.ftp.opendatasoft.com/sncf/gtfs/export-intercites-gtfs-last.zip
+GTFS-RT, service Trip Updates : https://proxy.transport.data.gouv.fr/resource/sncf-ic-gtfs-rt-trip-updates
+TER: https://eu.ftp.opendatasoft.com/sncf/gtfs/export-ter-gtfs-last.zip
+TGV: https://eu.ftp.opendatasoft.com/sncf/gtfs/export_gtfs_voyages.zip ;
+Thalys: https://www.data.gouv.fr/fr/datasets/r/cf7adb62-bbfe-4f1f-93f7-dbbad9fd60e4
+
+### Germany 
+NAP: https://service.mdm-portal.de/mdm-portal-application/
+Download available to registered users: https://www.opendata-oepnv.de/ht/de/organisation/delfi/startseite
+
+### Greece 
+NAP: www.nap.gov.gr
+
+could not find dataset
+
+### Hungary 
+https://napportal.kozut.hu/#/
+
+need to register and provide EU VAT number
+
+### Ireland 
+NAP: https://data.gov.ie
+
+https://www.transportforireland.ie/transitData/Data/GTFS_Irish_Rail.zip
+realtime: https://data.gov.ie/dataset/realtime-passenger-information-gtfsr/resource/cf4d42d8-9cde-45db-bac6-e2cfc9a9cc36?inner_span=True
+
+### Italy 
+http://www.cciss.it/
+### Latvia
+
+### Lithuania 
+www.visimarsrutai.lt/gtfs
+
+### Luxembourg 
+https://data.public.lu/en/
+
+### Malta 
+https://geoservices.transport.gov.mt/egis
+
+### Netherlands
+https://ntm.ndw.nu 
+
+### Norway 
+https://transportportal.atlas.vegvesen.no/no/
+
+### Poland
+https://dane.gov.pl/dataset/1739,krajowypunkt-dostepowy-kpdmultimodalne-usugiinformacji-o-podrozach
+
+### Portugal 
+
+### Romania 
+https://pna.cestrin.ro/ 
+
+### Slovakia https://odoprave.info
+
+### Slovenia 
+NAP - National Traffic
+Management
+Centre
+
+### Spain 
+https://nap.mitma.es/ 
+
+### Sweden 
+www.trafficdata.se 
+
+### Switzerland 
+www.opentransportdata.swiss
+
+### United Kingdom 
+https://data.gov.uk/
 
 ## Operator APIs
 
