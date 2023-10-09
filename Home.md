@@ -11,10 +11,10 @@ It's primarily designed for those who are members of the group and will consist 
 There are various things needed to help promote existing night trains services and they split into three categories
 1. gather - Detail how to get information from different sources for existing night trains and coded examples. The page for this is [here](gathering-existing-services).
 2. store - Information gathered (usually) needs to be stored somewhere and work is underway to bring this about. The page for this is [here](storing-existing-services).
-3. present - The information gathered and stored can then be presented in maps and other useful resources. The page for this is [here](presenting existing services).
+3. present - The information gathered and stored can then be presented in maps and other useful resources. The page for this is [here](presenting-existing-services).
 
 ### campaigning for additional night trains
-1. gather - Bring together potential new services from various studies. The page for this is [here](gathering future services).
-2. store - Unlike with current live services, a database (or at least a sophisticated DBMS) probably isn't needed. However, the information gathered will need to be stored somewhere. The page for this is [here](storing future services).
-3. present - Maps and other resources which help show what services could be provided. The page for this is [here](presenting future services).
+1. gather - Bring together potential new services from various studies. The page for this is [here](gathering-future-services).
+2. store - Unlike with current live services, a database (or at least a sophisticated DBMS) probably isn't needed. However, the information gathered will need to be stored somewhere. The page for this is [here](storing-future-services).
+3. present - Maps and other resources which help show what services could be provided. The page for this is [here](presenting-future-services).
 
