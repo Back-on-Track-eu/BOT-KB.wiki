@@ -1,8 +1,8 @@
 There are various ways of getting night train and other transport information.
 
-- National Access Points
-- operator (and other) APIs
-- MERITS
+- [National Access Points](#National-Access-Points)
+- [operator (and other) APIs](#Operator-APIs)
+- [MERITS](#MERITS)
 
 Details of each are set out below.
 
