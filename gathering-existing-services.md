@@ -23,18 +23,23 @@ https://developers.google.com/transit/gtfs/reference/extended-route-types
 ### NeTeX
 An alternative format which is used in some cases is NeTeX. Details can be found here: https://netex-cen.eu/
 
-A model for accessing all transport information has been set up by the EU and consists of each member state being responsible for their own National Access Point.
-
-The EU has provided details of each of the National Access Points in a table here: https://transport.ec.europa.eu/system/files/2023-09/its-national-access-points-2023-09-19.pdf
-
-Details for each country are set out below.
-
 ## National Access Points
-### Austria
-You download the timetables for train and other services (in GTFX format) here:
-[https://www.mobilitydata.gv.at/en/daten/soll-fahrplandaten-gtfs](https://data.oebb.at/de/datensaetze~soll-fahrplan-gtfs~)
+A model for accessing all transport information has been set up by the EU and consists of each member state being responsible for their own national access point.
 
-a key question is how to pick out the night time services
+The EU has provided links to each national access points (NAP) here: https://transport.ec.europa.eu/system/files/2023-09/its-national-access-points-2023-09-19.pdf
+
+Further details on each NAP including practical information on how to access data is set out below.
+
+### Austria
+NAP: https://www.mobilitydata.gv.at/
+
+A list of the datasets is here: https://data.mobilitaetsverbuende.at/de/data-sets
+
+Static data (GTFS): Routes, stops and timetables can be downloaded here: https://data.oebb.at/de/datensaetze~soll-fahrplan-gtfs~
+
+(not sure how to pick out the night train services)
+
+For NeTeX: https://www.mobilitydata.gv.at/en/daten/soll-fahrplandaten-netex
 
 ### Belgium
 
