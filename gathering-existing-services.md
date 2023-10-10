@@ -14,6 +14,8 @@ There are also resources on how to work with GTFS here: https://github.com/CUTR-
 
 Core information such as operators, routes and stops is available as a zipped set of comma delimited .txt files to be downloaded periodically. This is referred to as static data.
 
+Trafiklab, which serves Swedish transport, provides one of the clearest explanations of static data. The https://www.trafiklab.se/docs/using-trafiklab-data/using-gtfs-files/static-gtfs-files/
+
 Realtime updates, or dynamic data is available via a call to an API. https://developers.google.com/transit/gtfs-realtime
 A series of libraries have been created to interact with realtime data here: https://gtfs.org/resources/gtfs-realtime/
 
@@ -192,6 +194,9 @@ NAP: www.trafficdata.se
 
 Details on how to get static data: https://www.trafiklab.se/api/trafiklab-apis/gtfs-sverige-2/static-data/
 
+You will need to get an API key to access the data.
+
+Note - it doesn't include a shapes.txt file
 
 ### Switzerland 
 NAP: www.opentransportdata.swiss
@@ -203,14 +208,19 @@ NAP: https://data.gov.uk/
 
 ## Operator APIs
 
+### trafiklab (Sweden)
+
+A full working example of how to make a gtfs-based application with real time updates is here:
+https://github.com/trafiklab/gtfs-examples/tree/master/python/gtfsToTimetableApi
+
 ### Deutsche Bahn
-Can get stations, routes etc
+Here's how to get started:
 https://v5.db.transport.rest/getting-started.html
 
 ### SNCF
 Details on what can be found at SNCF is here: https://ressources.data.sncf.com/
 
-Here are some examples:
+Here are some (vaguely useful) examples:
 
 Object declared lost in real time
 https://data.sncf.com/explore/dataset/objets-trouves-gares/table/?sort=date
