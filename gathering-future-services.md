@@ -67,7 +67,13 @@ Below is a set of studies containing specific proposals for nighy train connecti
 * Berlin <> Glasgow (past 2040)
 * Berlin <> Lisbon (past 2040)
 
-4. Back-on-Track Belgium v.z.w./a.s.b.l. (2022): Hub4Brussels
+4. Back-on-Track Belgium v.z.w./a.s.b.l. (2022): [Hub4Brussels](https://en.backontrackbelgium.be/hub4brussels)
+* Amsterdam - Brussels - Barcelona/Nice
+* Paris - Brussels - Hamburg - Berlin
+* Brussels - Bologna - Rome
+* Brussels - Milan - Venice
+* Amsterdam - Brussels - Vienna - Innsbruck
+* Brussels - Malmo - Berlin - Warsaw - Prague
 
 5. Associació per a la Promoció del Transport Públic (PTP) (2023):
 
@@ -80,6 +86,7 @@ Below is a set of studies containing specific proposals for nighy train connecti
 * Malmö-Basel (not in final report)
 
 8. [Greenpeace study](https://www.greenpeace.org/static/planet4-eu-unit-stateless/2021/10/4bf6f8d5-obct-report-trains-final-oct2021.pdf)
+
 9. https://www.researchgate.net/publication/371213883_Understanding_preferences_for_night_trains_and_their_potential_to_replace_flights_in_Europe_The_case_of_Sweden/link/648bf10ac41fb852dd096d72/download
 
 10. https://www.eea.europa.eu/publications/transport-and-environment-report-2020
