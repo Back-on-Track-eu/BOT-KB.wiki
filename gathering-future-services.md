@@ -16,7 +16,7 @@ Below is a set of studies containing specific proposals for nighy train connecti
 * Bruxelles <> Bourg-St-Maurice (winter only)
 * Paris <> Venice
 
-2. Steer/kcw (2021): Long-distance cross-border passenger rail services
+2. [Steer/kcw (2021): Long-distance cross-border passenger rail services](https://www.steergroup.com/projects/long-distance-cross-border-passenger-rail-services-europe)
 * Brussels <> Prague (partly operational)
 * Barcelona <> Zurich
 * Malmo <> Brussels
