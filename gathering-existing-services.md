@@ -1,10 +1,17 @@
-There are various ways of getting night train and other transport information.
+There are various ways of getting night train and other transport information. Details of each are set out under the following headings
 
 - [National Access Points](#National-Access-Points)
 - [operator (and other) APIs](#Operator-APIs)
 - [MERITS](#MERITS)
 
-Details of each are set out below.
+
+## Scrapers
+
+Data is gathered using scrapers.
+
+The following scraper has been made for OBB data
+- https://github.com/twatzl/nightjet-crawler
+
 
 ## Data formats
 ### GTFS
