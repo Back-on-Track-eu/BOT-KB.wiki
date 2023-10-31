@@ -4,7 +4,9 @@ There are various ways of getting night train and other transport information. D
 - [operator (and other) APIs](#Operator-APIs)
 - [MERITS](#MERITS)
 
-we also need a list of night train providers which we will put on a train [here](./nighttrains)
+Early work on what information is to be gathered has been put together in a [spreadsheet here](https://docs.google.com/spreadsheets/d/15zsK-lBuibUtZ1s2FxVHvAmSu-pEuE0NDT6CAMYL2TY).
+
+A list of night train providers [is here](./nighttrains)
 
 ## Scrapers
 
