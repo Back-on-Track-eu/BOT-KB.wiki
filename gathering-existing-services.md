@@ -35,6 +35,10 @@ https://developers.google.com/transit/gtfs/reference/extended-route-types
 ### NeTeX
 An alternative format which is used in some cases is NeTeX. Details can be found here: https://netex-cen.eu/
 
+## The Mobility Database
+A reasonable starting point to get a list of GTFS feed providers is the Mobility Database which can be found here: 
+https://database.mobilitydata.org/
+
 ## National Access Points
 A model for accessing all transport information has been set up by the EU and consists of each member state being responsible for their own national access point.
 
