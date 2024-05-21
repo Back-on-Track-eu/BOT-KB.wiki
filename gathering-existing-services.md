@@ -263,6 +263,8 @@ https://www.accessibilite.sncf.com/informations-et-services/accessibilite-gare-p
 ### The Trainline
 https://github.com/trainline-eu
 
+UIC Station code from Trainline: https://github.com/trainline-eu/stations
+
 ## MERITS
 Railway information can also be obtained from MERITS, for which you need a licence.
 https://uic.org/passenger/passenger-services-group/merits
